@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        GKE_CLUSTER_NAME = 'k8-cl'
+        GKE_CLUSTER_NAME = 'c1'
         GKE_PROJECT_ID = 'hdfc-v-project'
         GKE_ZONE = 'us-central1'
         GIT_REPO_URL = 'https://github.com/nagasait-21/k8-cicd.git'
